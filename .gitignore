@@ -1,0 +1,21 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+override.tf
+override.tf.json
+
+# Secrets & Keys
+.env
+server/.env
+*.pem
+*.key
+id_ed25519*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
